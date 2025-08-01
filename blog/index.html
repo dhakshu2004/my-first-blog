@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Seasons Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+    <!-- Home Page -->
+    <div id="home" class="bike-list active">
+      <h1>SEASONS</h1>
+      <div class="bike-wrapper">
+
+        <!-- spring -->
+        <div class="bike-card">
+          <h2>Spring</h2>
+          <img src="./image/spring.jpg">      
+          <button onclick="showDetails('spring')">Read More</button>
+        </div>
+
+        <!-- autumn -->
+        <div class="bike-card">
+          <h2>Autumn</h2>
+          <img src="./image/autumn.jpg" alt="autumn">
+          <button onclick="showDetails('autumn')">Read More</button>
+        </div>
+
+        <!-- winter -->
+        <div class="bike-card">
+          <h2>Winter </h2>
+          <img src="./image/winter.jpg" alt="winter">
+          <button onclick="showDetails('winter')">Read More</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- spring Details -->
+    <div id="spring" class="bike-detail">
+      <h2>spring seasons</h2>
+      <img src="./image/spring1.jpg" alt="spring">
+      <p> It’s known for mild weather, blooming flowers, and new beginnings.<br>
+
+Encourages outdoor activities like hiking, gardening, and picnics.<br>
+
+Spring often symbolizes rebirth, hope, and fresh starts in literature, art, and philosophy.<br>
+
+Signals the start of many agricultural cycles.
+
+</p>
+      <button onclick="goBack()"> Back</button>
+    </div>
+
+    <!-- autumn details -->
+    <div id="autumn" class="bike-detail">
+      <h2>Autumn Seasons</h2>
+      <img src="./image/autumn1.jpg" alt="autumn">
+      <p>Autumn, also known as Fall (especially in the U.S. and Canada), is the season that comes after summer and before winter.<br>
+
+ It typically occurs from September to November in the Northern Hemisphere and March to May in the Southern Hemisphere.<br>
+
+Trees shed their leaves, which change color to brilliant shades of red, orange, yellow, and brown.<br>
+
+Many crops like pumpkins, apples, and grains are ready for harvest.<br>
+
+</p>
+      <button onclick="goBack()"> Back</button>
+    </div>
+
+    <!-- winter Details -->
+    <div id="winter" class="bike-detail">
+      <h2>Winter Seasons</h2>
+      <img src="./image/winter1.jpg" alt="winter">
+      <p>Winter is the coldest season of the year, arriving after autumn and before spring.<br>
+
+In the Northern Hemisphere, it typically spans from December to February, and in the Southern Hemisphere, from June to August.<br>
+
+
+Boost immunity, stay active indoors, and fight seasonal blues with light and warmth.<br>
+
+Winter often symbolizes rest, reflection, inner strength, and the beauty of silence.<br>
+
+</p>
+      <button onclick="goBack()"> Back</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
